@@ -23,7 +23,7 @@ export async function getServerSideProps({ params }) {
 
 export default function Paste({ content }) {
   return (
-    <pre style={{ padding: 30, whiteSpace: "pre-wrap" }}>
+    <pre style={{ padding: "40px", whiteSpace: "pre-wrap" }}>
       {content}
     </pre>
   );
