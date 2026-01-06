@@ -1,4 +1,3 @@
-"use client";
 import { useState } from "react";
 
 export default function Home() {
@@ -114,7 +113,7 @@ export default function Home() {
             padding: "12px",
             borderRadius: "8px",
             border: "none",
-            background: loading ? "#999" : "#2563eb",
+            background: loading ? "#9ca3af" : "#2563eb",
             color: "#fff",
             fontSize: "15px",
             cursor: loading ? "not-allowed" : "pointer",
@@ -125,7 +124,13 @@ export default function Home() {
         </button>
 
         {error && (
-          <p style={{ color: "#dc2626", marginTop: "12px", textAlign: "center" }}>
+          <p
+            style={{
+              color: "#dc2626",
+              marginTop: "12px",
+              textAlign: "center",
+            }}
+          >
             {error}
           </p>
         )}
